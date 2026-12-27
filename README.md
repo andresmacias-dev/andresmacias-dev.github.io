@@ -62,7 +62,9 @@ Trivia Turbo embeds its 20-second MP4 directly on its case-study page, with nati
 
 Use a **public repository** for free GitHub Pages and standard GitHub Actions runners.
 
-Recommended repository: `GrimSyntaxCloud/GrimSyntaxCloud.github.io`, which serves at `https://grimsyntaxcloud.github.io/`. A repository with another name also works at `https://grimsyntaxcloud.github.io/REPOSITORY/`.
+This portfolio is published from `andresmacias-dev/andresmacias-dev.github.io` at `https://andresmacias-dev.github.io/`. The original `GrimSyntaxCloud/GrimSyntaxCloud.github.io` remains intact and independently hosted at `https://grimsyntaxcloud.github.io/`. Project repositories and existing demo URLs remain unchanged.
+
+The dependency overrides in `package.json` address the current build-time audit findings in Astro’s SVGO selector chain and semver without changing the portfolio design or weakening the deploy audit. Revisit the overrides when upstream releases compatible patched ranges.
 
 1. Push this project to the chosen repository on branch `main`.
 2. In **Settings → Pages → Build and deployment**, select **GitHub Actions**.
