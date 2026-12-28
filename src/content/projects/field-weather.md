@@ -3,10 +3,11 @@ title: 'FIELD'
 description: 'An atmospheric weather dashboard with worldwide city search and a shared, rate-controlled forecast cache.'
 category: 'Web app'
 builtWithAI: true
-tags: ['JavaScript', 'Node.js', 'Azure', 'Cosmos DB']
+tags: ['JavaScript', 'Java', 'Azure', 'Cosmos DB']
 year: 2026
 order: 22
-status: 'Demo temporarily offline'
+status: 'Live'
+demo: 'https://gsc-field-student-be.azurewebsites.net/'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/javascript-showcase'
 image: 'images/projects/field-weather-home.webp'
@@ -35,12 +36,12 @@ Search a city, view the weather and switch between Fahrenheit/mph and Celsius/km
 
 ## How it works
 
-A bundled, attributed GeoNames city index handles search locally. A managed Node.js API retrieves attributed MET Norway forecasts and exposes temperature, wind, humidity, pressure and precipitation information.
+A bundled, attributed GeoNames city index handles search locally. A Java API retrieves attributed MET Norway forecasts and exposes temperature, wind, humidity, pressure and precipitation information. The restored API preserves the original Node.js implementation's shared cache and request limits while using a driver compatible with the existing Cosmos DB version.
 
 A small Cosmos DB cache coordinates requests across server instances. It respects provider cache headers and backoff responses, limits upstream request frequency, and uses a fixed number of cache slots. The cache stores weather model data rather than visitor accounts or raw location histories. Expired cache entries are removed within the configured retention policy.
 
-The interface is static, while the original live proxy ran on Azure Static Web Apps Free using a shared database pool. That deployment is currently offline. No weather subscription or API key is required.
+The current deployment uses Azure App Service Free (F1) under Azure for Students, with an isolated weather-cache collection in the shared Cosmos DB Free Tier account. The cache has 64 fixed slots and a shared request gate, with a 96-hour database TTL; data may be physically deleted after the deadline. The first request after inactivity may take longer. No weather subscription or API key is required.
 
 ## Built together
 
-I worked with ChatGPT/Codex to replace the obsolete services, design the interface and test real city searches and unit conversion. The recovery keeps the original weather-project purpose while making the service dependencies and data attribution explicit.
+I worked with ChatGPT/Codex to replace the obsolete services, design the interface and test real city searches and unit conversion. The recovery keeps the original weather-project purpose while making the service dependencies and data attribution explicit. The [App Service implementation](https://github.com/GrimSyntaxCloud/javascript-showcase/tree/restore-student-appservice-2026-12-28/apps/field/appservice-java21) retains the original frontend and uses a Java 21 runtime.
