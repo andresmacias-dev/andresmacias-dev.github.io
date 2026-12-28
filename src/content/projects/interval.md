@@ -6,10 +6,9 @@ builtWithAI: true
 tags: ['JavaScript', 'Node.js', 'Azure']
 year: 2026
 order: 21
-status: 'Live'
+status: 'Demo temporarily offline'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/javascript-showcase'
-demo: 'https://lively-desert-0d824e10f.2.azurestaticapps.net/'
 image: 'images/projects/interval-home.webp'
 imageAlt: 'Interval event poster with acid-yellow typography, cobalt statistics, pink registration and optical ring artwork.'
 imageFit: 'contain'
@@ -36,7 +35,7 @@ Use the fictional sample-fill option, submit the form and explore the three stat
 
 The original backend returned a response without saving registrations. This version preserves that behavior: submissions are validated and discarded. There is no ticket, account, payment, email or real event booking. The charts use the original fixed sample arrays and do not change after a submission.
 
-Azure Static Web Apps Free serves the interface and a managed Node.js API. Server-side allowlists and request-size limits check submitted fields independently of the browser. No database is needed and no personal details need to be entered.
+The original live deployment used Azure Static Web Apps Free to serve the interface and a managed Node.js API. That deployment is currently offline. Server-side allowlists and request-size limits check submitted fields independently of the browser. No database is needed and no personal details need to be entered.
 
 ## Built together
 
