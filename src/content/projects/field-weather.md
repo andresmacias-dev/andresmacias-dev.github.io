@@ -6,10 +6,9 @@ builtWithAI: true
 tags: ['JavaScript', 'Node.js', 'Azure', 'Cosmos DB']
 year: 2026
 order: 22
-status: 'Live'
+status: 'Demo temporarily offline'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/javascript-showcase'
-demo: 'https://lively-tree-03a3d9f0f.5.azurestaticapps.net/'
 image: 'images/projects/field-weather-home.webp'
 imageAlt: 'FIELD weather display with an indigo and teal sky, oversized temperature, curved horizon and a translucent city-search rail.'
 imageFit: 'contain'
@@ -40,7 +39,7 @@ A bundled, attributed GeoNames city index handles search locally. A managed Node
 
 A small Cosmos DB cache coordinates requests across server instances. It respects provider cache headers and backoff responses, limits upstream request frequency, and uses a fixed number of cache slots. The cache stores weather model data rather than visitor accounts or raw location histories. Expired cache entries are removed within the configured retention policy.
 
-The interface is static, while the proxy runs on Azure Static Web Apps Free using the existing shared database pool. No weather subscription or API key is required.
+The interface is static, while the original live proxy ran on Azure Static Web Apps Free using a shared database pool. That deployment is currently offline. No weather subscription or API key is required.
 
 ## Built together
 

@@ -6,7 +6,8 @@ builtWithAI: true
 tags: ['Node.js', 'Express', 'Azure', 'Cosmos DB', 'PHP']
 year: 2026
 order: 24
-status: 'Demo temporarily offline'
+status: 'Live'
+demo: 'https://gsc-the-edit-student-be.azurewebsites.net/'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/the-edit-cms'
 image: 'images/projects/the-edit-home.webp'
@@ -42,11 +43,11 @@ The editorial desk supports private demo workspaces, article and page editing, f
 
 Each visitor's editorial workspace is stored separately in Cosmos DB. Server-side sessions and role checks control access; users cannot read or edit another workspace. Permanent sample content is read-only and can be copied into a workspace for experimentation.
 
-Workspaces expire 96 hours after creation. The server checks that deadline, and an hourly cleanup job clears expired content, credentials, sessions and images while preserving the permanent examples. Images are validated, resized and compressed; explicit content and storage limits keep the public demo bounded.
+Workspaces are designed to expire 96 hours after creation. The server checks that deadline. Scheduled GitHub cleanup is currently paused, so physical deletion of expired content, credentials, sessions, and images is not guaranteed by a fixed deadline. Use fictional content and images only. Images are validated, resized and compressed; explicit content and storage limits keep the public demo bounded.
 
 ## The hosted edition
 
-The PHP/SQLite edition remains in the repository. The Azure edition preserves the editorial workflows in Node.js, Express and EJS so it can use Azure Static Web Apps Free and the existing shared Cosmos database. Credentials stay in server settings and protected deployment secrets.
+The PHP/SQLite edition remains in the repository. The Azure edition preserves the editorial workflows in Node.js, Express and EJS. The current deployment uses Azure App Service Free (F1) and a shared Cosmos DB Free Tier account under Azure for Students; the first request after inactivity may take longer. Credentials stay in server settings and protected deployment secrets.
 
 ## Built together
 

@@ -28,7 +28,8 @@
     "language": "JavaScript",
     "year": 2026,
     "repository": "https://github.com/GrimSyntaxCloud/endpoint-studio",
-    "caseStudy": "endpoint-studio"
+    "caseStudy": "endpoint-studio",
+    "demo": "https://gsc-endpoint-studio-student-be.azurewebsites.net/"
   },
   {
     "name": "relay-room",
@@ -38,7 +39,8 @@
     "language": "JavaScript",
     "year": 2026,
     "repository": "https://github.com/GrimSyntaxCloud/relay-room",
-    "caseStudy": "relay-room"
+    "caseStudy": "relay-room",
+    "demo": "https://gsc-relay-room-student-be.azurewebsites.net/"
   },
   {
     "name": "the-edit-cms",
@@ -48,7 +50,8 @@
     "language": "JavaScript",
     "year": 2026,
     "repository": "https://github.com/GrimSyntaxCloud/the-edit-cms",
-    "caseStudy": "the-edit"
+    "caseStudy": "the-edit",
+    "demo": "https://gsc-the-edit-student-be.azurewebsites.net/"
   },
   {
     "name": "eny-salon",
@@ -58,7 +61,8 @@
     "language": "JavaScript",
     "year": 2026,
     "repository": "https://github.com/GrimSyntaxCloud/eny-salon",
-    "caseStudy": "eny-salon"
+    "caseStudy": "eny-salon",
+    "demo": "https://gsc-eny-salon-student-be.azurewebsites.net/"
   },
   {
     "name": "city-atlas",
@@ -96,12 +100,13 @@
   {
     "name": "nodebucket",
     "title": "Nodebucket",
-    "description": "Angular task workspace with accessible movement controls, Cosmos DB persistence and fixed 96-hour visitor-task cleanup.",
+    "description": "Angular task workspace with accessible movement controls and Cosmos DB persistence for fictional sample tasks.",
     "group": "Applications",
     "language": "TypeScript",
     "year": 2023,
     "repository": "https://github.com/GrimSyntaxCloud/nodebucket",
-    "caseStudy": "nodebucket"
+    "caseStudy": "nodebucket",
+    "demo": "https://gsc-nodebucket-student-be.azurewebsites.net/"
   },
   {
     "name": "BCRS",
@@ -111,7 +116,8 @@
     "language": "TypeScript",
     "year": 2023,
     "repository": "https://github.com/GrimSyntaxCloud/BCRS",
-    "caseStudy": "bcrs"
+    "caseStudy": "bcrs",
+    "demo": "https://gsc-bcrs-student-be.azurewebsites.net/"
   },
   {
     "name": "loc8r",
@@ -171,7 +177,8 @@
     "language": "HTML",
     "year": 2022,
     "repository": "https://github.com/GrimSyntaxCloud/pets-r-us",
-    "caseStudy": "pets-r-us"
+    "caseStudy": "pets-r-us",
+    "demo": "https://gsc-pets-r-us-student-be.azurewebsites.net/"
   },
   {
     "name": "web-340",

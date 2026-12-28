@@ -6,7 +6,8 @@ builtWithAI: true
 tags: ['REST API', 'Node.js', 'MongoDB', 'Azure']
 year: 2026
 order: 26
-status: 'Demo temporarily offline'
+status: 'Live'
+demo: 'https://gsc-endpoint-studio-student-be.azurewebsites.net/'
 repository: 'https://github.com/GrimSyntaxCloud/endpoint-studio'
 visual: 'web'
 image: 'images/projects/endpoint-studio-home.webp'
@@ -38,9 +39,9 @@ The workbench lets visitors choose composers, people, teams or customers, create
 
 ## How it works
 
-A Node.js and Express API validates requests and stores visitor records in an isolated workspace. The Azure deployment uses native MongoDB access to the existing shared Cosmos DB database. A random bearer credential identifies each workspace; only its hash is stored on the server. Password examples use salted scrypt hashes, and invoice totals are calculated by the server.
+A Node.js and Express API validates requests and stores visitor records in an isolated workspace. The current Azure App Service Free (F1) deployment uses native MongoDB access to the shared Cosmos DB Free Tier account under Azure for Students. A random bearer credential identifies each workspace; only its hash is stored on the server. Password examples use salted scrypt hashes, and invoice totals are calculated by the server.
 
-Visitor workspaces expire 96 hours after creation. Editing data or signing in does not renew the deadline. Expired data is rejected by the API and physically removed by the next successful cleanup job. Fictional, read-only examples are bundled with the application and remain available after cleanup.
+Visitor workspaces are designed to expire 96 hours after creation; editing data or signing in does not renew the deadline. The API is designed to reject expired access. Scheduled GitHub cleanup is currently paused, so physical deletion is not guaranteed by a fixed deadline. Fictional, read-only examples are bundled with the application.
 
 The signup exercise demonstrates password verification within a private demo workspace; it is not a production identity service. Visitors should use fictional details and a password they do not use elsewhere.
 
@@ -48,4 +49,4 @@ The signup exercise demonstrates password verification within a private demo wor
 
 I worked with ChatGPT/Codex to recover the coursework, modernize its dependencies and build an interface around the real API. Validation covers private workspace isolation, expiry boundaries, immutable examples, malformed input, password handling, invoice preservation and database persistence. Customer edits also preserve unique usernames so invoice routes remain unambiguous.
 
-The demo was deployed through GitHub Actions with automated checks.
+The original Static Web Apps deployment used GitHub Actions with automated checks. The current App Service edition was deployed separately and may take longer to start after inactivity.

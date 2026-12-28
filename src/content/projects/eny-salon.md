@@ -6,7 +6,8 @@ builtWithAI: true
 tags: ['Node.js', 'Express', 'Azure', 'Cosmos DB', 'PHP']
 year: 2026
 order: 23
-status: 'Demo temporarily offline'
+status: 'Live'
+demo: 'https://gsc-eny-salon-student-be.azurewebsites.net/'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/eny-salon'
 image: 'images/projects/eny-salon-home.webp'
@@ -35,13 +36,13 @@ The demo shows how visitors browse the service menu, choose an available appoint
 
 Each visitor works in an isolated demo workspace. Bookings and staff changes persist in Cosmos DB without changing another visitor's records. Optional workspace sign-in lets you return with your own demo credentials. Permanent fictional examples remain protected.
 
-Visitor workspaces expire 96 hours after creation; edits do not extend that deadline. The server rejects expired access, and scheduled cleanup removes expired data. Workspace and record limits keep the demo small.
+Visitor workspaces are designed to expire 96 hours after creation; edits do not extend that deadline. The server is designed to reject expired access. Scheduled GitHub cleanup is currently paused, so physical deletion is not guaranteed by a fixed deadline. Workspace and record limits keep the demo small; use fictional data only.
 
 Confirmation messages stay in a clearly labeled demo outbox. The app sends no email, takes no payment and reserves no real salon appointment.
 
 ## From PHP coursework to a hosted edition
 
-The repository retains the PHP/SQLite edition. The published edition adapts its workflows to Express/EJS and managed Node.js functions on Azure Static Web Apps Free, using the existing shared Cosmos database. Server-side validation, CSRF protection, hashed passwords and collection-scoped credentials protect the hosted workflow.
+The repository retains the PHP/SQLite edition. The published edition adapts its workflows to Express/EJS. The current deployment uses Azure App Service Free (F1) and a shared Cosmos DB Free Tier account under Azure for Students; the first request after inactivity may take longer. Server-side validation, CSRF protection, hashed passwords and collection-scoped credentials protect the hosted workflow.
 
 ## Built together
 

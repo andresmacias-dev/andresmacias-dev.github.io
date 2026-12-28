@@ -6,7 +6,8 @@ builtWithAI: true
 tags: ['Angular', 'Node.js', 'Azure', 'Cosmos DB']
 year: 2023
 order: 2
-status: 'Demo temporarily offline'
+status: 'Live'
+demo: 'https://gsc-bcrs-student-be.azurewebsites.net/'
 visual: 'code'
 repository: 'https://github.com/GrimSyntaxCloud/BCRS'
 image: 'images/projects/bcrs-home.webp'
@@ -49,24 +50,24 @@ This portfolio demo places no real orders or payments. Use fictional profile det
 
 ## Demo data and cleanup
 
-Registered accounts expire 96 hours after creation, and their invoices expire with them. Editing an account does not extend its lifetime. Visitor-added invoices in the shared guest demo have their own 96-hour deadline. Permanent fictional samples remain available.
+Registered accounts and visitor-added guest invoices are designed to expire after 96 hours. Editing an account does not extend its lifetime. Permanent fictional samples remain available.
 
-The API rejects expired data immediately. An hourly cleanup workflow and cleanup on API access remove expired records; scheduled runs can be delayed, so physical deletion may happen after the deadline. The demo keeps full database-backed registration and invoice persistence during that window.
+The API is designed to reject expired records on access. The scheduled GitHub cleanup workflow is currently paused, so physical deletion is not guaranteed by a fixed deadline. Use fictional data only.
 
 ## The stack
 
-Angular Material and PrimeNG provide interface components, and Chart.js displays service counts. Azure Static Web Apps Free serves the frontend and an included Node.js Functions API. The API uses Mongoose to access Cosmos DB's MongoDB-compatible interface.
+Angular Material and PrimeNG provide interface components, and Chart.js displays service counts. The current demo serves the Angular frontend and Node.js API through Azure App Service Free (F1), under Azure for Students. The API uses Mongoose to access Cosmos DB's MongoDB-compatible interface.
 
-The server calculates prices from the fixed catalog, validates adjustments, enforces account ownership, and bounds account and invoice storage. BCRS, Nodebucket, and Pets-R-Us share one 400 RU/s database pool in the Cosmos free-tier account. Each app uses its own collections and scoped database credentials.
+The server calculates prices from the fixed catalog, validates adjustments, enforces account ownership, and bounds account and invoice storage. The restored demos use a shared Cosmos DB Free Tier account with app-specific collections and scoped database credentials.
 
 ## Explore the code
 
-The frontend lives in `src`, and the deployed demo API lives in `api`. Original team coursework remains credited in the source and interface. The repository includes setup instructions and a GitHub Actions workflow that tests, builds, deploys, and checks database connectivity.
+The frontend lives in `src`, and the deployed demo API lives in `api`. Original team coursework remains credited in the source and interface. The repository retains setup instructions and the earlier Static Web Apps deployment workflow; the current App Service edition was deployed separately.
 
-The frontend runs Angular 21 LTS with compatible Material and PrimeNG libraries, and CI checks dependency advisories. The Azure deployment uses free service tiers with the trial spending limit enabled; availability depends on the subscription remaining active.
+The frontend runs Angular 21 LTS with compatible Material and PrimeNG libraries, and CI checks dependency advisories. The current deployment uses free service tiers under Azure for Students; the first request after inactivity may take longer.
 
 ## Built together, iterated together
 
 The original application was a team coursework project. For the 2026 redesign, I worked with ChatGPT/Codex as a development collaborator: I chose the neumorphic direction, reviewed the working pages, and requested the final About-image cleanup. Together, we updated the presentation and checked the existing flows with automated tests and desktop and mobile browser checks.
 
-“Built with AI” describes the development process. The application does not call an AI model or add an AI service cost. The demo was hosted on Azure Static Web Apps Free.
+“Built with AI” describes the development process. The application does not call an AI model or add an AI service cost. The original Static Web Apps deployment was replaced by the current App Service edition.

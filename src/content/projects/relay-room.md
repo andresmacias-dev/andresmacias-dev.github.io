@@ -6,7 +6,8 @@ builtWithAI: true
 tags: ['WebRTC', 'Node.js', 'Azure', 'Cosmos DB']
 year: 2026
 order: 25
-status: 'Demo temporarily offline'
+status: 'Live'
+demo: 'https://gsc-relay-room-student-be.azurewebsites.net/'
 repository: 'https://github.com/GrimSyntaxCloud/relay-room'
 visual: 'web'
 image: 'images/projects/relay-room-home.webp'
@@ -38,9 +39,9 @@ The interface supports creating a room, inviting up to three other people, toggl
 
 ## How it works
 
-Native WebRTC carries media directly between participants. A Node.js API coordinates invitations, membership and connection messages; the Azure deployment uses a collection in the existing shared Cosmos DB database. The server stores connection metadata, never recordings or media streams. Random invitation and participant credentials are stored as hashes, and each participant can retrieve only connection messages addressed to them.
+Native WebRTC carries media directly between participants. A Node.js API coordinates invitations, membership and connection messages; the current Azure App Service Free (F1) deployment uses a collection in the shared Cosmos DB Free Tier account under Azure for Students. The server stores connection metadata, never recordings or media streams. Random invitation and participant credentials are stored as hashes, and each participant can retrieve only connection messages addressed to them.
 
-Rooms expire 30 minutes after creation, a shorter privacy window than the 96-hour policy for saved demo work. Edits and joins do not extend the deadline. Expired rooms become inaccessible immediately; scheduled cleanup removes their stored metadata on its next successful run.
+Rooms are designed to expire 30 minutes after creation. Edits and joins do not extend the deadline. Scheduled GitHub cleanup is currently paused, so physical deletion of stored metadata is not guaranteed by a fixed deadline. Use fictional room names.
 
 ## The free connection tradeoff
 
@@ -50,4 +51,4 @@ The app uses a public STUN server to help browsers establish direct connections.
 
 I worked with ChatGPT/Codex to recover the original project, redesign the interface and replace its signaling layer. Automated tests cover invitation access, room limits, private signaling, host controls, expiry and MongoDB persistence. Two browser participants connected using generated test video and silent audio; the controls and departure flow were checked without using a real camera or microphone.
 
-The demo was deployed through GitHub Actions with automated checks.
+The original Static Web Apps deployment used GitHub Actions with automated checks. The current App Service edition was deployed separately and may take longer to start after inactivity.

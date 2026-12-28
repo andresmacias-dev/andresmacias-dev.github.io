@@ -6,7 +6,8 @@ builtWithAI: true
 tags: ['Express', 'EJS', 'Azure', 'Cosmos DB']
 year: 2022
 order: 6
-status: 'Demo temporarily offline'
+status: 'Live'
+demo: 'https://gsc-pets-r-us-student-be.azurewebsites.net/'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/pets-r-us'
 image: 'images/projects/pets-r-us-home.webp'
@@ -43,15 +44,15 @@ The interface includes responsive navigation, visible keyboard focus, Escape-to-
 
 **Take a peek inside** shows permanent, read-only sample appointments. The **Join the club** flow uses fictional details and a unique demo password, then lets visitors save a grooming, boarding, or training request. The clubhouse shows each visitor’s own requests, and **Edit profile** updates account details.
 
-Requests do not reserve dates, send emails, or collect payments. Visitor accounts expire 96 hours after registration; their requests expire no later than the account. The server rejects expired data immediately, and scheduled cleanup removes expired records while preserving the fictional samples.
+Requests do not reserve dates, send emails, or collect payments. Visitor accounts are designed to expire 96 hours after registration, with requests expiring no later than the account. The server is designed to reject expired access while preserving fictional samples. Scheduled GitHub cleanup is currently paused, and physical deletion is not guaranteed by a fixed deadline.
 
 ## Behind the clubhouse
 
-Express renders EJS pages through managed Node.js HTTP functions on Azure Static Web Apps Free. Passport handles authentication, passwords are hashed with scrypt, and form submissions use session-bound CSRF tokens. The server checks appointment ownership independently of the interface.
+Express renders EJS pages through the current Azure App Service Free (F1) deployment under Azure for Students. Passport handles authentication, passwords are hashed with scrypt, and form submissions use session-bound CSRF tokens. The server checks appointment ownership independently of the interface.
 
-Cosmos DB’s MongoDB-compatible interface stores accounts, appointments, and sessions in app-specific collections. Pets-R-Us shares a 400 RU/s database pool with BCRS and Nodebucket, with credentials scoped to each app’s collections. The original Heroku deployment has been replaced by this free Azure setup.
+Cosmos DB’s MongoDB-compatible interface stores accounts, appointments, and sessions in app-specific collections. Pets-R-Us uses a shared Cosmos DB Free Tier account with credentials scoped to each app’s collections. The original Heroku and later Static Web Apps deployments have been replaced by this free Azure setup, which may take longer to start after inactivity.
 
-GitHub Actions runs the integration tests, dependency audit, and production packaging before deployment, then checks database connectivity. The redesign adds no paid assets, external font requests, or new backend services.
+The repository retains integration tests, dependency audits, and its earlier Static Web Apps packaging workflow; the current App Service edition was deployed separately. The redesign adds no paid assets, external font requests, or new backend services.
 
 ## Built together, iterated together
 

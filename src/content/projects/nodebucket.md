@@ -6,7 +6,8 @@ builtWithAI: true
 tags: ['Angular', 'Node.js', 'Azure', 'Cosmos DB']
 year: 2023
 order: 3
-status: 'Demo temporarily offline'
+status: 'Live'
+demo: 'https://gsc-nodebucket-student-be.azurewebsites.net/'
 visual: 'web'
 repository: 'https://github.com/GrimSyntaxCloud/nodebucket'
 image: 'images/projects/nodebucket-home.webp'
@@ -37,20 +38,20 @@ Everyone shares this board and can change visitor-created tasks. A permanent fic
 
 ## Demo data and cleanup
 
-Visitor-created tasks expire 96 hours after creation. Editing a task or moving it between lists does not restart that clock. The shared employee board and permanent sample task remain available.
+The board is shared and visitor-created tasks are intended for temporary fictional use. The shared employee board and permanent sample task remain available.
 
-The API filters expired tasks immediately. Cleanup on API access and an hourly GitHub Actions workflow remove expired records; delayed scheduled runs may postpone physical deletion. Nodebucket shares the existing 400 RU/s Cosmos database pool with the other backend demos, using a collection and credentials scoped to the app.
+The scheduled GitHub cleanup workflow is currently paused, so do not rely on a fixed physical deletion deadline. The restored demo uses a shared Cosmos DB Free Tier account, with a collection and credentials scoped to the app.
 
 ## The interface
 
 Angular Material provides the form fields, cards, and controls. Angular CDK handles dragging tasks between the lists. Tasks can be added through a validated form and removed using a confirmation dialog. Move buttons provide a keyboard and touch alternative to dragging, using the same saved task operations.
 
-I worked with AI to redesign the app as a graphite, warm-grey and lilac workspace. A completion ring reflects the actual board, task cards show their status, and mobile layouts keep entry and movement controls usable. The redesign preserves the database and cleanup rules.
+I worked with AI to redesign the app as a graphite, warm-grey and lilac workspace. A completion ring reflects the actual board, task cards show their status, and mobile layouts keep entry and movement controls usable. The redesign preserves the database-backed task flow.
 
 ## Behind the interface
 
-Azure Static Web Apps serves the frontend and a managed Node.js Functions API. The API stores tasks in Cosmos DB through its MongoDB interface. The same task operations run through Express for local development.
+The current Azure App Service Free (F1) deployment serves the frontend and Node.js API under Azure for Students. The API stores tasks in Cosmos DB through its MongoDB interface. The same task operations run through Express for local development.
 
-The backend validates task input, limits stored tasks, and detects conflicting updates. GitHub Actions runs integration tests, builds the frontend and API, deploys changes from the main branch, and checks database connectivity afterward.
+The backend validates task input, limits stored tasks, and detects conflicting updates. The repository retains integration tests and its earlier Static Web Apps build workflow; the current App Service edition was deployed separately.
 
-The demo was hosted on Azure's free service tiers. The frontend runs Angular 21 LTS with compatible Material and PrimeNG libraries. CI checks dependency advisories alongside the automated tests and production build.
+The current demo uses Azure free service tiers; the first request after inactivity may take longer. The frontend runs Angular 21 LTS with compatible Material and PrimeNG libraries. CI checks dependency advisories alongside the automated tests and production build.
