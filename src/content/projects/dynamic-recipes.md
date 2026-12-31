@@ -7,7 +7,7 @@ tags: ['JavaScript', 'CSS', 'Responsive design']
 year: 2018
 order: 12
 status: 'Live'
-demo: 'https://grimsyntaxcloud.github.io/Dynamic-recipe-project/'
+demo: 'https://andresmacias-dev.github.io/Dynamic-recipe-project/'
 visual: 'web'
 image: 'images/projects/dynamic-recipes-home.webp'
 imageAlt: 'Dynamic Recipes with an oversized cobalt magazine masthead, tomato accents and an asymmetric food-photo collection.'
@@ -23,7 +23,7 @@ screenshots:
     caption: 'Original, half and double portions update the recipe; print styling includes the selected amounts and all directions.'
     width: 1265
     height: 2520
-repository: 'https://github.com/GrimSyntaxCloud/Dynamic-recipe-project'
+repository: 'https://github.com/andresmacias-dev/Dynamic-recipe-project'
 ---
 
 ## The project

@@ -8,8 +8,8 @@ year: 2019
 order: 7
 status: 'Live'
 visual: 'web'
-repository: 'https://github.com/GrimSyntaxCloud/prism-lanes'
-demo: 'https://grimsyntaxcloud.github.io/prism-lanes/'
+repository: 'https://github.com/andresmacias-dev/prism-lanes'
+demo: 'https://andresmacias-dev.github.io/prism-lanes/'
 image: 'images/projects/prism-lanes-home.webp'
 imageAlt: 'Prism Lanes After Dark homepage with oversized neon lettering and an interactive three-dimensional bowling lane.'
 imageFit: 'contain'

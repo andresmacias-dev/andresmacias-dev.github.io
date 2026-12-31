@@ -8,8 +8,8 @@ year: 2020
 order: 7
 status: 'Live'
 visual: 'web'
-repository: 'https://github.com/GrimSyntaxCloud/Dice-game'
-demo: 'https://grimsyntaxcloud.github.io/Dice-game/'
+repository: 'https://github.com/andresmacias-dev/Dice-game'
+demo: 'https://andresmacias-dev.github.io/Dice-game/'
 image: 'images/projects/pig-dice-home.webp'
 imageAlt: 'PIG Dice Game with a cobalt tabletop, lime and ivory score cards, and a red die.'
 imageFit: 'contain'

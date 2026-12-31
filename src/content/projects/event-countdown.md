@@ -8,8 +8,8 @@ year: 2020
 order: 8
 status: 'Live'
 visual: 'code'
-repository: 'https://github.com/GrimSyntaxCloud/countdown'
-demo: 'https://grimsyntaxcloud.github.io/countdown/'
+repository: 'https://github.com/andresmacias-dev/countdown'
+demo: 'https://andresmacias-dev.github.io/countdown/'
 image: 'images/projects/event-countdown-home.webp'
 imageAlt: 'Event Countdown with amber split-flap digits on a dark board and a compact event-name and date form.'
 imageFit: 'contain'
